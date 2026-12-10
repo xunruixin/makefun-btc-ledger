@@ -1,5 +1,7 @@
 # BTC Ledger — Confirmed-Trend Rider
 
+![make.fun bounty](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4.svg) ![rank](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/xunruixin/makefun-btc-ledger/rank.svg) ![reward](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/xunruixin/makefun-btc-ledger/reward.svg)
+
 A trading bot for make.fun's "BTC Ledger: Trade 3 Assets, Keep the Most BTC"
 bounty (competition `u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4`,
 harness `btc-ledger/v1`). It starts with 1 BTC of paper money and trades ETH,
@@ -34,3 +36,5 @@ in, `{"action":"hold"}` / `{"action":"buy","pct":N}` / `{"action":"sell","pct":N
 ## License
 
 MIT — see `LICENSE`.
+
+Entered in [BTC Ledger: Trade 3 Assets, Keep the Most BTC](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4?ref=na19j9dn) on make.fun.
